@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 400px;
+  margin: 50px auto;
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.clock {
+  background: #ff4d4d;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.hint {
+  display: block;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.input-box {
+  display: flex;
+  gap: 5px;
+  margin: 15px 0;
+}
+
+.input-box input {
+  flex: 1;
+  padding: 8px;
+}
+
+.add-btn {
+  background: #007bff;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.list li {
+  background: white;
+  margin-bottom: 8px;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
